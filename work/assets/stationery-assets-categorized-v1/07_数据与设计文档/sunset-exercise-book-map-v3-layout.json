@@ -1,0 +1,65 @@
+{
+  "canvas": [
+    1024,
+    576
+  ],
+  "camera_bounds": [
+    0,
+    0,
+    1024,
+    576
+  ],
+  "walkable_segment": [
+    [
+      40,
+      500
+    ],
+    [
+      982,
+      500
+    ]
+  ],
+  "player_spawn": [
+    310,
+    500
+  ],
+  "boss_spawn": [
+    716,
+    500
+  ],
+  "clear_duel_zone": [
+    205,
+    248,
+    835,
+    500
+  ],
+  "soft_boundaries": {
+    "left_page_curl": [
+      20,
+      480,
+      58,
+      528
+    ],
+    "right_page_curl": [
+      940,
+      480,
+      1004,
+      528
+    ]
+  },
+  "circle_trails": {
+    "max_visible": 3,
+    "opacity_new_to_old": [
+      0.69,
+      0.29,
+      0.16
+    ]
+  },
+  "parallax": {
+    "far": 0.12,
+    "binding": 0.28,
+    "playfield": 1.0,
+    "circle_trails": 1.0,
+    "foreground": 1.12
+  }
+}

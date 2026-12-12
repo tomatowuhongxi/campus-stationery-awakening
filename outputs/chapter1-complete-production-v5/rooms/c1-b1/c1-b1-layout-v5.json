@@ -1,0 +1,190 @@
+{
+  "room_id": "c1-b1",
+  "room_name": "低格线",
+  "native_size": [
+    1280,
+    360
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "spawn": [
+    48,
+    220
+  ],
+  "solids": [
+    [
+      0,
+      256,
+      240,
+      104
+    ],
+    [
+      272,
+      240,
+      176,
+      120
+    ],
+    [
+      480,
+      272,
+      192,
+      88
+    ],
+    [
+      720,
+      224,
+      208,
+      136
+    ],
+    [
+      976,
+      256,
+      304,
+      104
+    ],
+    [
+      0,
+      336,
+      1280,
+      24
+    ]
+  ],
+  "one_way_platforms": [
+    [
+      320,
+      160,
+      80,
+      32
+    ],
+    [
+      432,
+      144,
+      80,
+      32
+    ],
+    [
+      544,
+      128,
+      112,
+      32
+    ]
+  ],
+  "hazards": [
+    [
+      568,
+      312,
+      72,
+      24
+    ]
+  ],
+  "exits": {
+    "left": "c1-a2",
+    "right": "c1-b2"
+  },
+  "route_legend": {
+    "main": "honey-gold",
+    "optional_challenge": "muted-teal",
+    "failure_recovery": "silver-gray"
+  },
+  "layers": [
+    "layers/source-c1-b1-bg-far-v1.png",
+    "layers/source-c1-b1-bg-mid-v1.png",
+    "layers/source-c1-b1-decor-fg-v1.png",
+    "layers/source-c1-b1-terrain-v1.png",
+    "layers/c1-b1-material-boundary-upgrade-v5.png"
+  ],
+  "preview_only_actor": true,
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        1280,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        184
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        320,
+        32,
+        40
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        1248,
+        24,
+        32,
+        184
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        1248,
+        320,
+        32,
+        40
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        208,
+        320
+      ],
+      "destination": "c1-a2"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        208,
+        320
+      ],
+      "destination": "c1-b2"
+    }
+  ],
+  "expected_first_clear_minutes": [
+    4,
+    6
+  ],
+  "package_version": "v5-complete-chapter",
+  "self_contained_source_layers": [
+    "layers/source-c1-b1-bg-far-v1.png",
+    "layers/source-c1-b1-bg-mid-v1.png",
+    "layers/source-c1-b1-decor-fg-v1.png",
+    "layers/source-c1-b1-terrain-v1.png",
+    "layers/c1-b1-material-boundary-upgrade-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow"
+  ]
+}

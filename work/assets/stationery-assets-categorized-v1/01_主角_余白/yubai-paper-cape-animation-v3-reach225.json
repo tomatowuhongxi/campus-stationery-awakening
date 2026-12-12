@@ -1,0 +1,225 @@
+{
+  "character": "余白",
+  "design": "碎屑小人形 / 纸壳半披风",
+  "sheet": {
+    "width": 1600,
+    "height": 672,
+    "cell": [
+      160,
+      96
+    ],
+    "columns": 10,
+    "rows": 7
+  },
+  "facing": "right",
+  "ground_y_in_cell": 84,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "loop": true,
+      "durations_ms": [
+        130,
+        120,
+        120,
+        110,
+        110,
+        110,
+        120,
+        120,
+        130,
+        150
+      ]
+    },
+    "run": {
+      "row": 1,
+      "loop": true,
+      "durations_ms": [
+        75,
+        65,
+        60,
+        65,
+        70,
+        75,
+        65,
+        60,
+        65,
+        70
+      ],
+      "contact_frames": [
+        0,
+        5
+      ]
+    },
+    "jump": {
+      "row": 2,
+      "loop": false,
+      "durations_ms": [
+        90,
+        90,
+        70,
+        75,
+        90,
+        90,
+        75,
+        75,
+        90,
+        120
+      ],
+      "takeoff_frame": 2,
+      "apex_frames": [
+        4,
+        5
+      ],
+      "landing_frame": 8
+    },
+    "slash": {
+      "row": 3,
+      "loop": false,
+      "durations_ms": [
+        85,
+        70,
+        85,
+        45,
+        50,
+        60,
+        75,
+        90,
+        100,
+        115
+      ],
+      "tell_frames": [
+        1,
+        2
+      ],
+      "active_frames": [
+        3,
+        4,
+        5
+      ],
+      "recovery_frames": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "reach_scale": 2.25,
+      "vertical_coverage_scale": 1.16,
+      "recommended_spacing_px": 86,
+      "active_hitboxes": {
+        "3": [
+          48,
+          31,
+          82,
+          54
+        ],
+        "4": [
+          48,
+          24,
+          104,
+          65
+        ],
+        "5": [
+          48,
+          26,
+          101,
+          62
+        ]
+      }
+    },
+    "thrust": {
+      "row": 4,
+      "loop": false,
+      "durations_ms": [
+        85,
+        70,
+        85,
+        45,
+        45,
+        60,
+        75,
+        90,
+        100,
+        115
+      ],
+      "tell_frames": [
+        1,
+        2
+      ],
+      "active_frames": [
+        3,
+        4,
+        5
+      ],
+      "recovery_frames": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "reach_scale": 2.25,
+      "vertical_coverage_scale": 1.18,
+      "recommended_spacing_px": 88,
+      "active_hitboxes": {
+        "3": [
+          50,
+          51,
+          80,
+          33
+        ],
+        "4": [
+          50,
+          48,
+          102,
+          37
+        ],
+        "5": [
+          50,
+          48,
+          102,
+          37
+        ]
+      }
+    },
+    "focus": {
+      "row": 5,
+      "loop": true,
+      "durations_ms": [
+        130,
+        130,
+        130,
+        130,
+        130,
+        145,
+        145,
+        145,
+        145,
+        160
+      ],
+      "heal_tick_frame": 5,
+      "notes": "碎屑保持低位椭圆环绕，不遮挡眼睛与身体轮廓"
+    },
+    "hurt": {
+      "row": 6,
+      "loop": false,
+      "durations_ms": [
+        60,
+        65,
+        65,
+        70,
+        75,
+        85,
+        95,
+        105,
+        115,
+        130
+      ],
+      "invulnerability_flash_frames": [
+        1,
+        3
+      ],
+      "control_returns_frame": 8
+    }
+  },
+  "version": "v3-reach225",
+  "notes": "单格扩为 160×96；角色本体位置不变，生效帧前端约为原始距离的 2.25 倍，并提供接近一个身位的安全间隔。"
+}

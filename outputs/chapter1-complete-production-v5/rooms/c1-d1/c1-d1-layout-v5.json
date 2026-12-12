@@ -1,0 +1,424 @@
+{
+  "room_id": "c1-d1",
+  "room_name": "断开的等号",
+  "native_size": [
+    1280,
+    720
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "camera_zones": [
+    [
+      0,
+      0,
+      640,
+      360
+    ],
+    [
+      640,
+      0,
+      640,
+      360
+    ],
+    [
+      0,
+      360,
+      640,
+      360
+    ],
+    [
+      640,
+      360,
+      640,
+      360
+    ]
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    8,
+    12
+  ],
+  "spawn": [
+    56,
+    176
+  ],
+  "exits": {
+    "left": "c1-c2",
+    "right": "c1-d2"
+  },
+  "solids": [
+    [
+      0,
+      208,
+      208,
+      80
+    ],
+    [
+      256,
+      288,
+      176,
+      64
+    ],
+    [
+      496,
+      384,
+      176,
+      64
+    ],
+    [
+      736,
+      480,
+      176,
+      64
+    ],
+    [
+      960,
+      560,
+      320,
+      128
+    ],
+    [
+      64,
+      512,
+      192,
+      64
+    ],
+    [
+      336,
+      592,
+      176,
+      96
+    ],
+    [
+      608,
+      560,
+      160,
+      128
+    ],
+    [
+      1008,
+      240,
+      272,
+      80
+    ],
+    [
+      0,
+      688,
+      1280,
+      32
+    ]
+  ],
+  "one_way_platforms": [
+    {
+      "rect": [
+        192,
+        240,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        432,
+        336,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        672,
+        432,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        896,
+        512,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        240,
+        464,
+        72,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        512,
+        528,
+        72,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        832,
+        368,
+        80,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        896,
+        304,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        816,
+        240,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        736,
+        176,
+        80,
+        16
+      ],
+      "kind": "paper"
+    }
+  ],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        1280,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        104
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        240,
+        32,
+        480
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        1248,
+        24,
+        32,
+        488
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        1248,
+        640,
+        32,
+        80
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        128,
+        240
+      ],
+      "destination": "c1-c2"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        512,
+        640
+      ],
+      "destination": "c1-d2"
+    }
+  ],
+  "hazards": [],
+  "mechanisms": [
+    {
+      "id": "arc_a",
+      "type": "rotating_incomplete_arc",
+      "pivot": [
+        352,
+        392
+      ],
+      "radius": 78,
+      "states_degrees": [
+        -24,
+        12,
+        42
+      ]
+    },
+    {
+      "id": "arc_b",
+      "type": "rotating_incomplete_arc",
+      "pivot": [
+        624,
+        472
+      ],
+      "radius": 92,
+      "states_degrees": [
+        -36,
+        0,
+        34
+      ]
+    },
+    {
+      "id": "arc_c",
+      "type": "rotating_incomplete_arc",
+      "pivot": [
+        848,
+        400
+      ],
+      "radius": 86,
+      "states_degrees": [
+        -18,
+        20,
+        54
+      ]
+    }
+  ],
+  "routes": {
+    "main": [
+      [
+        48,
+        192
+      ],
+      [
+        176,
+        192
+      ],
+      [
+        304,
+        272
+      ],
+      [
+        544,
+        368
+      ],
+      [
+        784,
+        464
+      ],
+      [
+        1000,
+        544
+      ],
+      [
+        1240,
+        544
+      ]
+    ],
+    "recovery": [
+      [
+        304,
+        672
+      ],
+      [
+        416,
+        576
+      ],
+      [
+        560,
+        528
+      ],
+      [
+        704,
+        544
+      ],
+      [
+        848,
+        528
+      ],
+      [
+        1000,
+        544
+      ]
+    ],
+    "optional": [
+      [
+        784,
+        464
+      ],
+      [
+        864,
+        352
+      ],
+      [
+        936,
+        288
+      ],
+      [
+        856,
+        224
+      ],
+      [
+        776,
+        160
+      ]
+    ]
+  },
+  "rest_point": null,
+  "arena": null,
+  "layers": [
+    "layers/c1-d1-far-v5.png",
+    "layers/c1-d1-mid-v5.png",
+    "layers/c1-d1-walls-v5.png",
+    "layers/c1-d1-shadows-v5.png",
+    "layers/c1-d1-terrain-v5.png",
+    "layers/c1-d1-mechanisms-v5.png",
+    "layers/c1-d1-decor-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow",
+    "warning-before-hazard"
+  ]
+}

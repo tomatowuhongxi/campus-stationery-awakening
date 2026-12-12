@@ -1,0 +1,534 @@
+{
+  "room_id": "c1-c1",
+  "room_name": "银环井",
+  "native_size": [
+    640,
+    720
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    3,
+    6
+  ],
+  "spawn": [
+    56,
+    144
+  ],
+  "exits": {
+    "top_left": "c1-b2",
+    "lower_right": "c1-c2-page-spine-back",
+    "fiber_secret": "chapter3-bottom-page-after-a4"
+  },
+  "solids": [
+    [
+      0,
+      176,
+      144,
+      64
+    ],
+    [
+      256,
+      256,
+      128,
+      64
+    ],
+    [
+      512,
+      240,
+      128,
+      64
+    ],
+    [
+      288,
+      384,
+      144,
+      64
+    ],
+    [
+      0,
+      464,
+      144,
+      64
+    ],
+    [
+      288,
+      576,
+      144,
+      64
+    ],
+    [
+      496,
+      624,
+      144,
+      96
+    ],
+    [
+      0,
+      672,
+      496,
+      48
+    ]
+  ],
+  "one_way_platforms": [
+    {
+      "rect": [
+        112,
+        96,
+        80,
+        32
+      ],
+      "kind": "sticky"
+    },
+    {
+      "rect": [
+        240,
+        80,
+        112,
+        32
+      ],
+      "kind": "ruler"
+    },
+    {
+      "rect": [
+        400,
+        112,
+        96,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        160,
+        224,
+        64,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        416,
+        208,
+        80,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        448,
+        336,
+        80,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        160,
+        416,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        176,
+        544,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        432,
+        544,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        448,
+        480,
+        80,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        304,
+        448,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        176,
+        400,
+        80,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        48,
+        336,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        176,
+        288,
+        80,
+        16
+      ],
+      "kind": "paper"
+    }
+  ],
+  "moving_platforms": [
+    {
+      "id": "ring_lift_left",
+      "x": 80,
+      "path_y": [
+        304,
+        416
+      ],
+      "period_seconds": 3.2,
+      "phase": 0.0
+    },
+    {
+      "id": "ring_lift_right",
+      "x": 480,
+      "path_y": [
+        304,
+        448
+      ],
+      "period_seconds": 4.0,
+      "phase": 0.5
+    }
+  ],
+  "hazards": [
+    {
+      "type": "short_binding_needles",
+      "rect": [
+        368,
+        550,
+        44,
+        26
+      ]
+    }
+  ],
+  "ability_gates": [
+    {
+      "ability": "A3 回形牵引",
+      "anchor": [
+        320,
+        60
+      ],
+      "function": "bottom_to_top_shortcut"
+    },
+    {
+      "ability": "A4 聚散穿隙",
+      "rect": [
+        48,
+        608,
+        48,
+        64
+      ],
+      "destination": "chapter3_bottom_page_secret"
+    }
+  ],
+  "collectibles": [
+    {
+      "type": "孔边记忆碎片",
+      "position": [
+        462,
+        94
+      ],
+      "route": "upper_optional"
+    }
+  ],
+  "safe_fall_floor": [
+    0,
+    672,
+    640,
+    48
+  ],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        640,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        104
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_middle",
+      "rect": [
+        0,
+        208,
+        32,
+        384
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_a4_seal",
+      "rect": [
+        0,
+        592,
+        32,
+        80
+      ],
+      "side": "left",
+      "collision": "ability_gate",
+      "ability": "A4 聚散穿隙"
+    },
+    {
+      "id": "right_main",
+      "rect": [
+        608,
+        24,
+        32,
+        488
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "id": "b2_entry",
+      "side": "left",
+      "range_y": [
+        128,
+        208
+      ],
+      "destination": "c1-b2"
+    },
+    {
+      "id": "a4_fiber_secret",
+      "side": "left",
+      "range_y": [
+        592,
+        672
+      ],
+      "destination": "chapter3-bottom-page-after-a4",
+      "requires_ability": "A4 聚散穿隙"
+    },
+    {
+      "id": "page_spine_exit",
+      "side": "right",
+      "range_y": [
+        512,
+        672
+      ],
+      "destination": "c1-c2-page-spine-back"
+    }
+  ],
+  "routes": {
+    "first_descent": [
+      [
+        48,
+        160
+      ],
+      [
+        112,
+        160
+      ],
+      [
+        192,
+        208
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        456,
+        192
+      ],
+      [
+        560,
+        224
+      ],
+      [
+        488,
+        320
+      ],
+      [
+        360,
+        368
+      ],
+      [
+        208,
+        400
+      ],
+      [
+        80,
+        448
+      ],
+      [
+        208,
+        528
+      ],
+      [
+        336,
+        560
+      ],
+      [
+        536,
+        608
+      ]
+    ],
+    "upper_optional": [
+      [
+        112,
+        160
+      ],
+      [
+        152,
+        80
+      ],
+      [
+        296,
+        64
+      ],
+      [
+        448,
+        96
+      ]
+    ],
+    "return_climb": [
+      [
+        536,
+        608
+      ],
+      [
+        472,
+        528
+      ],
+      [
+        488,
+        464
+      ],
+      [
+        344,
+        432
+      ],
+      [
+        216,
+        384
+      ],
+      [
+        88,
+        320
+      ],
+      [
+        216,
+        272
+      ],
+      [
+        320,
+        240
+      ]
+    ],
+    "safe_fall": [
+      [
+        560,
+        272
+      ],
+      [
+        520,
+        592
+      ],
+      [
+        536,
+        608
+      ]
+    ],
+    "a3_shortcut": [
+      [
+        320,
+        608
+      ],
+      [
+        320,
+        58
+      ]
+    ],
+    "a4_secret": [
+      [
+        72,
+        640
+      ],
+      [
+        24,
+        640
+      ]
+    ]
+  },
+  "layers": [
+    "c1-c1-bg-far-v3.png",
+    "c1-c1-bg-mid-v3.png",
+    "c1-c1-boundary-walls-v3.png",
+    "c1-c1-platform-shadows-v3.png",
+    "c1-c1-terrain-v3.png",
+    "c1-c1-moving-platforms-v3.png",
+    "c1-c1-decor-fg-v3.png"
+  ],
+  "material_pass": {
+    "light_direction": "upper_right",
+    "solid_side_depth_px": [
+      10,
+      16
+    ],
+    "one_way_side_depth_px": [
+      6,
+      8
+    ],
+    "contact_occlusion_px": [
+      2,
+      4
+    ],
+    "cast_shadow_offset_px": [
+      8,
+      10
+    ],
+    "collision_invariant": "all playable top edges unchanged"
+  },
+  "background_note": "Derived locally from the saved B2 far background after two built-in Imagegen network failures."
+}

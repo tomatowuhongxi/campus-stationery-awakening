@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#242628"/>
+  <rect x="34" y="30" width="1212" height="660" rx="8" fill="#332f2d" stroke="#6c5c51" stroke-width="3"/>
+  <rect x="55" y="50" width="1170" height="70" fill="#2a2929" stroke="#5c514b" stroke-width="2"/>
+  <text x="82" y="83" fill="#f4ead1" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700">课桌地图 · 已记录</text>
+  <text x="82" y="106" fill="#b9afa0" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15">纸页轮廓只显示已经亲自走过的房间；虚线是尚未开启的捷径</text>
+  <text x="1168" y="91" text-anchor="end" fill="#e1c47d" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18">第三排</text>
+
+  <!-- world-space physical hints -->
+  <path d="M112 298 H1170" stroke="#594d47" stroke-width="10" opacity="0.5"/>
+  <path d="M112 306 H1170" stroke="#8a6855" stroke-width="2" opacity="0.55"/>
+  <text x="1120" y="286" fill="#806f63" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13">桌面高度</text>
+
+  <!-- chapter 5 -->
+  <g id="chapter-5" fill="#d8cfb8" stroke="#eee5cf" stroke-width="2">
+    <text x="112" y="157" fill="#d8cfb8" stroke="none" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">第五章 · 倒计时讲台</text>
+    <rect x="112" y="180" width="54" height="28"/>
+    <rect x="186" y="168" width="66" height="40"/>
+    <rect x="276" y="168" width="70" height="40"/>
+    <rect x="370" y="168" width="52" height="40"/>
+    <rect x="262" y="228" width="100" height="34"/>
+    <rect x="185" y="240" width="50" height="30"/>
+    <rect x="390" y="240" width="50" height="30"/>
+    <path d="M166 194 H186 M252 188 H276 M346 188 H370 M311 208 V228 M235 255 H262 M362 245 H390" fill="none"/>
+  </g>
+
+  <!-- chapter 4 -->
+  <g id="chapter-4" fill="#b8894c" stroke="#e0b36d" stroke-width="2">
+    <text x="498" y="152" fill="#d7aa68" stroke="none" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">第四章 · 书脊高地</text>
+    <rect x="535" y="176" width="74" height="30"/>
+    <rect x="557" y="224" width="58" height="34"/>
+    <rect x="526" y="280" width="78" height="34"/>
+    <rect x="640" y="228" width="72" height="34"/>
+    <rect x="670" y="278" width="54" height="32"/>
+    <rect x="652" y="174" width="56" height="30"/>
+    <path d="M572 206 V224 M586 258 V280 M615 241 H640 M676 228 V204 M689 262 V278" fill="none"/>
+  </g>
+
+  <!-- hub -->
+  <g id="hub" fill="#6faaa1" stroke="#bfe3da" stroke-width="2.5">
+    <text x="480" y="353" fill="#9cd2c8" stroke="none" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">核心聚落 · 放学后的第三排</text>
+    <rect x="478" y="370" width="112" height="40"/>
+    <rect x="610" y="360" width="132" height="58"/>
+    <rect x="762" y="372" width="72" height="38"/>
+    <rect x="646" y="438" width="64" height="32"/>
+    <path d="M590 390 H610 M742 389 H762 M677 418 V438" fill="none"/>
+  </g>
+
+  <!-- chapter 1 -->
+  <g id="chapter-1" fill="#d19a58" stroke="#efc27f" stroke-width="2">
+    <text x="850" y="316" fill="#efbd78" stroke="none" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">第一章 · 夕照练习册</text>
+    <rect x="856" y="344" width="56" height="30"/>
+    <rect x="932" y="344" width="74" height="30"/>
+    <rect x="1027" y="334" width="52" height="54"/>
+    <rect x="1019" y="410" width="68" height="32"/>
+    <rect x="924" y="410" width="72" height="32"/>
+    <rect x="849" y="410" width="54" height="32"/>
+    <path d="M912 359 H932 M1006 359 H1027 M1053 388 V410 M1019 426 H996 M924 426 H903" fill="none"/>
+  </g>
+
+  <!-- chapter 2 -->
+  <g id="chapter-2" fill="#a84e49" stroke="#e18a79" stroke-width="2">
+    <text x="955" y="488" fill="#df8172" stroke="none" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">第二章 · 红墨走廊</text>
+    <rect x="944" y="510" width="58" height="30"/>
+    <rect x="1020" y="510" width="72" height="30"/>
+    <rect x="1110" y="500" width="58" height="40"/>
+    <rect x="1030" y="564" width="62" height="30"/>
+    <rect x="1122" y="568" width="58" height="30"/>
+    <rect x="1115" y="622" width="72" height="32"/>
+    <rect x="1021" y="622" width="66" height="32"/>
+    <rect x="934" y="615" width="62" height="39"/>
+    <path d="M1002 525 H1020 M1092 525 H1110 M1139 540 V568 M1122 583 H1092 M1151 598 V622 M1115 638 H1087 M1021 638 H996" fill="none"/>
+  </g>
+
+  <!-- chapter 3 -->
+  <g id="chapter-3" fill="#687c89" stroke="#a8c0cc" stroke-width="2">
+    <text x="612" y="512" fill="#a8c0cc" stroke="none" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">第三章 · 桌缝装订层</text>
+    <rect x="650" y="530" width="66" height="30"/>
+    <rect x="657" y="578" width="62" height="32"/>
+    <rect x="745" y="578" width="76" height="32"/>
+    <rect x="840" y="566" width="54" height="44"/>
+    <rect x="760" y="632" width="68" height="30"/>
+    <rect x="660" y="632" width="72" height="30"/>
+    <path d="M683 560 V578 M719 594 H745 M821 594 H840 M867 610 V647 H828 M760 647 H732" fill="none"/>
+  </g>
+
+  <!-- major world connections -->
+  <g fill="none" stroke="#cbbca6" stroke-width="4">
+    <path d="M834 391 H856"/>
+    <path d="M884 442 V471 H973 V510"/>
+    <path d="M965 654 V676 H696 V662"/>
+    <path d="M677 470 V530"/>
+    <path d="M575 370 V314"/>
+    <path d="M535 191 H458 V194 H422"/>
+  </g>
+
+  <!-- shortcut connections -->
+  <g fill="none" stroke="#9a8d80" stroke-width="2" stroke-dasharray="8 7">
+    <path d="M944 525 H870 V454 H710"/>
+    <path d="M650 545 H590 V418"/>
+    <path d="M609 191 H630 V344 H700 V360"/>
+    <path d="M1087 426 H1140 V470 H1092 V510"/>
+  </g>
+
+  <!-- icons: rest -->
+  <g fill="#2a2929" stroke="#f5d991" stroke-width="2">
+    <circle cx="949" cy="426" r="9"/><circle cx="1062" cy="579" r="9"/>
+    <circle cx="690" cy="594" r="9"/><circle cx="569" cy="240" r="9"/>
+    <circle cx="308" cy="245" r="9"/><circle cx="675" cy="389" r="9"/>
+  </g>
+  <g stroke="#f5d991" stroke-width="2" fill="none">
+    <path d="M945 426 H953 M949 422 V430"/><path d="M1058 579 H1066 M1062 575 V583"/>
+    <path d="M686 594 H694 M690 590 V598"/><path d="M565 240 H573 M569 236 V244"/>
+    <path d="M304 245 H312 M308 241 V249"/><path d="M671 389 H679 M675 385 V393"/>
+  </g>
+
+  <!-- fast travel icons -->
+  <g fill="#272929" stroke="#8ed1c5" stroke-width="2">
+    <circle cx="657" cy="389" r="10"/><circle cx="693" cy="389" r="10"/><path d="M667 389 H683"/>
+    <circle cx="1058" cy="525" r="10"/><circle cx="1082" cy="525" r="10"/><path d="M1068 525 H1072"/>
+    <circle cx="776" cy="594" r="10"/><circle cx="800" cy="594" r="10"/><path d="M786 594 H790"/>
+    <circle cx="674" cy="245" r="10"/><circle cx="698" cy="245" r="10"/><path d="M684 245 H688"/>
+    <circle cx="307" cy="188" r="10"/><circle cx="331" cy="188" r="10"/><path d="M317 188 H321"/>
+  </g>
+
+  <!-- puzzle markers -->
+  <g fill="#efe2c3" stroke="#544b45" stroke-width="2">
+    <rect x="1050" y="349" width="12" height="12" transform="rotate(45 1056 355)"/>
+    <rect x="1145" y="578" width="12" height="12" transform="rotate(45 1151 584)"/>
+    <rect x="860" y="582" width="12" height="12" transform="rotate(45 866 588)"/>
+    <rect x="561" y="289" width="12" height="12" transform="rotate(45 567 295)"/>
+    <rect x="305" y="235" width="12" height="12" transform="rotate(45 311 241)"/>
+  </g>
+
+  <!-- boss markers -->
+  <g fill="#c75a4b" stroke="#ffd29a" stroke-width="3">
+    <path d="M876 416 l10 10 -10 10 -10-10z"/>
+    <path d="M966 621 l10 10 -10 10 -10-10z"/>
+    <path d="M696 635 l10 10 -10 10 -10-10z"/>
+    <path d="M680 181 l10 10 -10 10 -10-10z"/>
+    <path d="M137 185 l10 10 -10 10 -10-10z"/>
+  </g>
+
+  <!-- current room -->
+  <rect x="610" y="360" width="132" height="58" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <rect x="603" y="353" width="146" height="72" fill="none" stroke="#8fd4c7" stroke-width="1" opacity="0.65"/>
+  <g fill="#f8f3e7">
+    <rect x="750" y="374" width="5" height="5"/><rect x="759" y="369" width="4" height="4"/><rect x="764" y="379" width="3" height="3"/>
+  </g>
+
+  <!-- legend -->
+  <rect x="76" y="572" width="486" height="88" fill="#292929" stroke="#514944" stroke-width="2"/>
+  <text x="96" y="600" fill="#d9cdbd" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700">图例</text>
+  <circle cx="112" cy="625" r="9" fill="#2a2929" stroke="#f5d991" stroke-width="2"/>
+  <path d="M108 625 H116 M112 621 V629" stroke="#f5d991" stroke-width="2"/>
+  <text x="130" y="630" fill="#bfb4a5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14">休息点</text>
+  <circle cx="224" cy="625" r="9" fill="#272929" stroke="#8ed1c5" stroke-width="2"/>
+  <circle cx="246" cy="625" r="9" fill="#272929" stroke="#8ed1c5" stroke-width="2"/>
+  <path d="M233 625 H237" stroke="#8ed1c5" stroke-width="2"/>
+  <text x="262" y="630" fill="#bfb4a5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14">夹桥站</text>
+  <rect x="344" y="618" width="12" height="12" fill="#efe2c3" stroke="#544b45" stroke-width="2" transform="rotate(45 350 624)"/>
+  <text x="368" y="630" fill="#bfb4a5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14">主解谜</text>
+  <path d="M478 615 l10 10 -10 10 -10-10z" fill="#c75a4b" stroke="#ffd29a" stroke-width="2"/>
+  <text x="500" y="630" fill="#bfb4a5" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14">Boss</text>
+
+  <text x="1180" y="676" text-anchor="end" fill="#7f746c" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13">示意图 v0.1 · 完整探索状态</text>
+</svg>

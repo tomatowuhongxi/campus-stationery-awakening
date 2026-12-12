@@ -1,0 +1,77 @@
+{
+  "room_id": "c1-a2",
+  "room_name": "页角门槛",
+  "native_size": [
+    960,
+    360
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "spawn": [
+    48,
+    252
+  ],
+  "solids": [
+    [
+      0,
+      288,
+      176,
+      72
+    ],
+    [
+      160,
+      336,
+      192,
+      24
+    ],
+    [
+      336,
+      272,
+      160,
+      88
+    ],
+    [
+      496,
+      336,
+      128,
+      24
+    ],
+    [
+      624,
+      256,
+      336,
+      104
+    ]
+  ],
+  "one_way_platforms": [
+    [
+      208,
+      256,
+      96,
+      16
+    ],
+    [
+      512,
+      224,
+      80,
+      32
+    ]
+  ],
+  "hazards": [],
+  "exits": {
+    "left": "c1-a1",
+    "right": "c1-b1"
+  },
+  "route_legend": {
+    "main": "honey-gold",
+    "optional_challenge": "muted-teal",
+    "failure_recovery": "silver-gray"
+  },
+  "layers": [
+    "c1-a2-bg-far-v1.png",
+    "c1-a2-bg-mid-v1.png",
+    "c1-a2-terrain-v1.png",
+    "c1-a2-decor-fg-v1.png"
+  ],
+  "preview_only_actor": true
+}

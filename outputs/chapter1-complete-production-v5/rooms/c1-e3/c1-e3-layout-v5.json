@@ -1,0 +1,208 @@
+{
+  "room_id": "c1-e3",
+  "room_name": "缺口夹桥",
+  "native_size": [
+    640,
+    360
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "camera_zones": [
+    [
+      0,
+      0,
+      640,
+      360
+    ]
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    1,
+    2
+  ],
+  "spawn": [
+    56,
+    264
+  ],
+  "exits": {
+    "left": "c1-e2",
+    "right": "c1-f1"
+  },
+  "solids": [
+    [
+      0,
+      288,
+      216,
+      72
+    ],
+    [
+      424,
+      288,
+      216,
+      72
+    ],
+    [
+      0,
+      336,
+      640,
+      24
+    ]
+  ],
+  "one_way_platforms": [
+    {
+      "rect": [
+        208,
+        272,
+        72,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        360,
+        272,
+        72,
+        16
+      ],
+      "kind": "paper"
+    }
+  ],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        640,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        200
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        320,
+        32,
+        40
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        608,
+        24,
+        32,
+        200
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        608,
+        320,
+        32,
+        40
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "c1-e2"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "c1-f1"
+    }
+  ],
+  "hazards": [],
+  "mechanisms": [],
+  "routes": {
+    "main": [
+      [
+        48,
+        272
+      ],
+      [
+        176,
+        272
+      ],
+      [
+        248,
+        256
+      ],
+      [
+        320,
+        272
+      ],
+      [
+        392,
+        256
+      ],
+      [
+        480,
+        272
+      ],
+      [
+        608,
+        272
+      ]
+    ]
+  },
+  "rest_point": {
+    "type": "boss_antechamber",
+    "name": "缺口夹桥",
+    "position": [
+      320,
+      272
+    ]
+  },
+  "arena": null,
+  "layers": [
+    "layers/c1-e3-far-v5.png",
+    "layers/c1-e3-mid-v5.png",
+    "layers/c1-e3-walls-v5.png",
+    "layers/c1-e3-shadows-v5.png",
+    "layers/c1-e3-terrain-v5.png",
+    "layers/c1-e3-mechanisms-v5.png",
+    "layers/c1-e3-decor-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow",
+    "warning-before-hazard"
+  ]
+}

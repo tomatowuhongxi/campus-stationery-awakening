@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#252628"/>
+  <rect x="18" y="16" width="604" height="328" rx="5" fill="#332f2d" stroke="#705d50" stroke-width="2"/>
+  <rect x="34" y="32" width="572" height="50" fill="#292828" stroke="#5e5048"/>
+  <text x="52" y="57" fill="#f4e8cd" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">夕照练习册</text>
+  <text x="52" y="74" fill="#b9aa98" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">方格步道 · 当前记录</text>
+
+  <g fill="none" stroke="#ddaa67" stroke-width="4">
+    <path d="M76 207 H128 M183 207 H224 M348 189 H382 M430 174 H470 M535 191 H565"/>
+    <path d="M405 126 V100 H475" stroke="#908277" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+
+  <g fill="#c98f50" stroke="#efc481" stroke-width="2">
+    <rect x="50" y="192" width="26" height="30"/>
+    <rect x="128" y="188" width="55" height="38"/>
+    <rect x="224" y="142" width="124" height="94"/>
+    <rect x="382" y="98" width="48" height="152"/>
+    <rect x="470" y="148" width="65" height="52"/>
+    <rect x="565" y="164" width="34" height="54"/>
+  </g>
+
+  <g fill="#4e4038" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <text x="63" y="211">A1</text>
+    <text x="155" y="211">B1</text>
+    <text x="286" y="194">B2</text>
+    <text x="406" y="180">C1</text>
+    <text x="502" y="178">D1</text>
+    <text x="582" y="195">B</text>
+  </g>
+
+  <rect x="218" y="136" width="136" height="106" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <rect x="213" y="131" width="146" height="116" fill="none" stroke="#8fd2c6" stroke-width="1" opacity="0.75"/>
+  <g fill="#f7f1e3">
+    <rect x="363" y="150" width="4" height="4"/>
+    <rect x="370" y="145" width="3" height="3"/>
+    <rect x="373" y="154" width="3" height="3"/>
+  </g>
+
+  <circle cx="151" cy="198" r="8" fill="#292929" stroke="#f3d48a" stroke-width="2"/>
+  <path d="M147 198 H155 M151 194 V202" stroke="#f3d48a" stroke-width="2"/>
+  <path d="M499 164 l8 8 -8 8 -8-8z" fill="#f0dec0" stroke="#615147" stroke-width="2"/>
+  <path d="M582 176 l9 9 -9 9 -9-9z" fill="#c95d4f" stroke="#ffd199" stroke-width="2"/>
+
+  <rect x="62" y="278" width="516" height="42" fill="#292929" stroke="#514740"/>
+  <rect x="82" y="294" width="22" height="12" fill="#c98f50" stroke="#efc481"/>
+  <text x="114" y="304" fill="#baaF9f" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">已探索</text>
+  <rect x="184" y="289" width="30" height="22" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="224" y="304" fill="#baaF9f" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">当前房</text>
+  <path d="M310 294 l7 7 -7 7 -7-7z" fill="#f0dec0" stroke="#615147"/>
+  <text x="328" y="304" fill="#baaF9f" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">主解谜</text>
+  <path d="M426 294 l7 7 -7 7 -7-7z" fill="#c95d4f" stroke="#ffd199"/>
+  <text x="444" y="304" fill="#baaF9f" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11">Boss</text>
+</svg>

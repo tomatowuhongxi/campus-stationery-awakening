@@ -1,0 +1,29 @@
+{
+  "package_id": "chapter1-map-production-v4-page-spine-back",
+  "room": "c1-c2-page-spine-back",
+  "engine_target": "Godot 4.7.1 Stable",
+  "native_resolution": [
+    640,
+    360
+  ],
+  "folders": {
+    "rooms/c1-c2": "complete room previews, layers, route overlay and layout data",
+    "mechanisms": "transparent reusable hinged-flap and pressure-tab sprites",
+    "source": "image-generation prompt and attempt record"
+  },
+  "primary_files": [
+    "README.md",
+    "rooms/c1-c2/c1-c2-preview-v4.png",
+    "rooms/c1-c2/c1-c2-preview-flap-active-v4.png",
+    "rooms/c1-c2/c1-c2-route-overlay-v4.png",
+    "rooms/c1-c2/c1-c2-layout-v4.json",
+    "c1-c2-page-flap-states-board-v4.png",
+    "c1-c2-production-board-v4.png",
+    "chapter1-minimap-page-spine-back-v4.png",
+    "mechanisms/page-back-flap-neutral-v1.png",
+    "mechanisms/page-back-flap-active-v1.png",
+    "mechanisms/page-pressure-tab-v1.png",
+    "source/imagegen-background-attempt-v4.md",
+    "build_page_spine_back_v4.py"
+  ]
+}

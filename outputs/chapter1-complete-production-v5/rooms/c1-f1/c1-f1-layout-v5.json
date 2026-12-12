@@ -1,0 +1,162 @@
+{
+  "room_id": "c1-f1",
+  "room_name": "静止的圆心",
+  "native_size": [
+    640,
+    360
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "camera_zones": [
+    [
+      0,
+      0,
+      640,
+      360
+    ]
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    1,
+    2
+  ],
+  "spawn": [
+    56,
+    264
+  ],
+  "exits": {
+    "left": "c1-e3",
+    "right": "c1-f2"
+  },
+  "solids": [
+    [
+      0,
+      288,
+      640,
+      72
+    ]
+  ],
+  "one_way_platforms": [],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        640,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        200
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        320,
+        32,
+        40
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        608,
+        24,
+        32,
+        200
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        608,
+        320,
+        32,
+        40
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "c1-e3"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "c1-f2"
+    }
+  ],
+  "hazards": [],
+  "mechanisms": [],
+  "routes": {
+    "main": [
+      [
+        48,
+        272
+      ],
+      [
+        160,
+        272
+      ],
+      [
+        320,
+        272
+      ],
+      [
+        480,
+        272
+      ],
+      [
+        608,
+        272
+      ]
+    ]
+  },
+  "rest_point": null,
+  "arena": null,
+  "layers": [
+    "layers/c1-f1-far-v5.png",
+    "layers/c1-f1-mid-v5.png",
+    "layers/c1-f1-walls-v5.png",
+    "layers/c1-f1-shadows-v5.png",
+    "layers/c1-f1-terrain-v5.png",
+    "layers/c1-f1-mechanisms-v5.png",
+    "layers/c1-f1-decor-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow",
+    "warning-before-hazard"
+  ]
+}

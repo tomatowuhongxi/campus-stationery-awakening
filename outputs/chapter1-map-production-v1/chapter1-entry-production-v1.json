@@ -1,0 +1,44 @@
+{
+  "chapter": "第一章·夕照练习册",
+  "production_slice": "入口段 C1-A1 → C1-A2 → C1-B1",
+  "total_native_span": [
+    2880,
+    360
+  ],
+  "rooms": [
+    {
+      "id": "c1-a1",
+      "name": "翻开的第一页",
+      "size": [
+        640,
+        360
+      ],
+      "directory": "rooms/c1-a1"
+    },
+    {
+      "id": "c1-a2",
+      "name": "页角门槛",
+      "size": [
+        960,
+        360
+      ],
+      "directory": "rooms/c1-a2"
+    },
+    {
+      "id": "c1-b1",
+      "name": "低格线",
+      "size": [
+        1280,
+        360
+      ],
+      "directory": "rooms/c1-b1"
+    }
+  ],
+  "route_colors": {
+    "main": "#f4c552",
+    "optional": "#6ba6a3",
+    "recovery": "#bbc1be"
+  },
+  "background_source": "built-in Imagegen; Chapter 1 sunset classroom far layer",
+  "environment_modules": 16
+}

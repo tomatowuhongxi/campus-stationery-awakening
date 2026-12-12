@@ -1,0 +1,347 @@
+{
+  "room_id": "c1-d2",
+  "room_name": "余数平台",
+  "native_size": [
+    1280,
+    360
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "camera_zones": [
+    [
+      0,
+      0,
+      640,
+      360
+    ],
+    [
+      640,
+      0,
+      640,
+      360
+    ]
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    5,
+    7
+  ],
+  "spawn": [
+    56,
+    264
+  ],
+  "exits": {
+    "left": "c1-d1",
+    "right": "c1-e1"
+  },
+  "solids": [
+    [
+      0,
+      288,
+      208,
+      72
+    ],
+    [
+      272,
+      256,
+      144,
+      104
+    ],
+    [
+      480,
+      288,
+      160,
+      72
+    ],
+    [
+      704,
+      224,
+      160,
+      136
+    ],
+    [
+      928,
+      272,
+      160,
+      88
+    ],
+    [
+      1152,
+      240,
+      128,
+      120
+    ],
+    [
+      0,
+      336,
+      1280,
+      24
+    ]
+  ],
+  "one_way_platforms": [
+    {
+      "rect": [
+        208,
+        240,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        416,
+        224,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        624,
+        256,
+        80,
+        16
+      ],
+      "kind": "sticky"
+    },
+    {
+      "rect": [
+        864,
+        192,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        1088,
+        224,
+        64,
+        16
+      ],
+      "kind": "ruler"
+    },
+    {
+      "rect": [
+        560,
+        176,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        752,
+        144,
+        80,
+        16
+      ],
+      "kind": "ring"
+    }
+  ],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        1280,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        200
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        320,
+        32,
+        40
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        1248,
+        24,
+        32,
+        168
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        1248,
+        304,
+        32,
+        56
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "c1-d1"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        192,
+        304
+      ],
+      "destination": "c1-e1"
+    }
+  ],
+  "hazards": [
+    {
+      "type": "short_graphite_needles",
+      "rect": [
+        520,
+        262,
+        52,
+        26
+      ]
+    },
+    {
+      "type": "short_graphite_needles",
+      "rect": [
+        980,
+        246,
+        44,
+        26
+      ]
+    }
+  ],
+  "mechanisms": [],
+  "routes": {
+    "main": [
+      [
+        48,
+        272
+      ],
+      [
+        176,
+        272
+      ],
+      [
+        240,
+        224
+      ],
+      [
+        336,
+        240
+      ],
+      [
+        448,
+        208
+      ],
+      [
+        560,
+        272
+      ],
+      [
+        664,
+        240
+      ],
+      [
+        752,
+        208
+      ],
+      [
+        840,
+        176
+      ],
+      [
+        976,
+        256
+      ],
+      [
+        1120,
+        208
+      ],
+      [
+        1240,
+        224
+      ]
+    ],
+    "recovery": [
+      [
+        560,
+        320
+      ],
+      [
+        664,
+        320
+      ],
+      [
+        752,
+        208
+      ]
+    ],
+    "optional": [
+      [
+        448,
+        208
+      ],
+      [
+        600,
+        160
+      ],
+      [
+        792,
+        128
+      ],
+      [
+        912,
+        176
+      ]
+    ]
+  },
+  "rest_point": null,
+  "arena": null,
+  "layers": [
+    "layers/c1-d2-far-v5.png",
+    "layers/c1-d2-mid-v5.png",
+    "layers/c1-d2-walls-v5.png",
+    "layers/c1-d2-shadows-v5.png",
+    "layers/c1-d2-terrain-v5.png",
+    "layers/c1-d2-mechanisms-v5.png",
+    "layers/c1-d2-decor-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow",
+    "warning-before-hazard"
+  ]
+}

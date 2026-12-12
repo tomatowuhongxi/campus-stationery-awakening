@@ -1,0 +1,147 @@
+{
+  "room_id": "c1-a1",
+  "room_name": "翻开的第一页",
+  "native_size": [
+    640,
+    360
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "spawn": [
+    80,
+    252
+  ],
+  "solids": [
+    [
+      0,
+      288,
+      640,
+      72
+    ],
+    [
+      144,
+      240,
+      176,
+      48
+    ]
+  ],
+  "one_way_platforms": [
+    [
+      352,
+      224,
+      96,
+      16
+    ]
+  ],
+  "hazards": [],
+  "exits": {
+    "left": "第三排",
+    "right": "c1-a2"
+  },
+  "route_legend": {
+    "main": "honey-gold",
+    "optional_challenge": "muted-teal",
+    "failure_recovery": "silver-gray"
+  },
+  "layers": [
+    "layers/source-c1-a1-bg-far-v1.png",
+    "layers/source-c1-a1-bg-mid-v1.png",
+    "layers/source-c1-a1-decor-fg-v1.png",
+    "layers/source-c1-a1-terrain-v1.png",
+    "layers/c1-a1-material-boundary-upgrade-v5.png"
+  ],
+  "preview_only_actor": true,
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        640,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        200
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        320,
+        32,
+        40
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        608,
+        24,
+        32,
+        200
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        608,
+        320,
+        32,
+        40
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "第三排"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "c1-a2"
+    }
+  ],
+  "expected_first_clear_minutes": [
+    2,
+    3
+  ],
+  "package_version": "v5-complete-chapter",
+  "self_contained_source_layers": [
+    "layers/source-c1-a1-bg-far-v1.png",
+    "layers/source-c1-a1-bg-mid-v1.png",
+    "layers/source-c1-a1-decor-fg-v1.png",
+    "layers/source-c1-a1-terrain-v1.png",
+    "layers/c1-a1-material-boundary-upgrade-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow"
+  ]
+}

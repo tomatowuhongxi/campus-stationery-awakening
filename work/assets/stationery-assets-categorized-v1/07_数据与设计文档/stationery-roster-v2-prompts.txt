@@ -1,0 +1,14 @@
+Built-in imagegen prompt set — Stationery Awakening V2
+
+1. Iconic roster redesign
+
+Redesign the four school-stationery characters as ultra-simple, flat, exaggerated pixel-art-inspired sprites. Put uniqueness into outer silhouettes rather than small decoration. Keep the left-to-right order: hero Yubai, compass boss, red correction-pen boss, stapler boss. Use crisp stepped edges, a uniform charcoal outline and no more than four flat colors per character. No gradients, textures, realistic mechanisms, costumes, limbs added to the hero, text or shadows. Use a perfectly flat #00ff00 background.
+
+Yubai: almost-white limbless eraser; tiny square eyes; muted-teal sleeve; three gathering crumbs.
+Compass: elongated inverted-V; hinge as target eye; broken arc crown with bold ticks; one needle leg and one graphite leg.
+Red pen: strongly forward-leaning body; oversized check-mark cap; broad black nib; one floating vermilion correction check/underline.
+Stapler: two huge opposing blocks; hinge as single eye; exactly three oversized staple fangs.
+
+2. Yubai anti-rice-ball refinement
+
+Redesign only Yubai so it unmistakably reads as a worn living eraser rather than food. Use a low, broad horizontal wedge about 1.7 times wider than tall, with a mostly flat rubbed underside, a clear diagonal shaved front face and a small two-step chipped rear corner. No triangular peak, dome or bite mark. Keep two tiny charcoal eyes, no mouth and absolutely no limbs. Add one oblique muted-teal paper sleeve with a loose folded tab, one graphite-smudge patch along the underside, and exactly three square crumbs moving toward the rear. Use only flat warm ivory, beige, muted teal and charcoal on a uniform #00ff00 background. Avoid rice balls, dumplings, bread, cheese wedges, food wrappers, gradients and 3D rendering.

@@ -1,0 +1,210 @@
+{
+  "window_mullion": {
+    "source_cell": [
+      50,
+      20,
+      170,
+      330
+    ],
+    "trimmed_size": [
+      98,
+      301
+    ],
+    "file": "01-window_mullion-v1.png"
+  },
+  "window_sill": {
+    "source_cell": [
+      245,
+      190,
+      380,
+      160
+    ],
+    "trimmed_size": [
+      331,
+      83
+    ],
+    "file": "02-window_sill-v1.png"
+  },
+  "spiral_ring_large": {
+    "source_cell": [
+      620,
+      35,
+      360,
+      315
+    ],
+    "trimmed_size": [
+      316,
+      262
+    ],
+    "file": "03-spiral_ring_large-v1.png"
+  },
+  "binding_ring_distant": {
+    "source_cell": [
+      980,
+      90,
+      255,
+      260
+    ],
+    "trimmed_size": [
+      159,
+      184
+    ],
+    "file": "04-binding_ring_distant-v1.png"
+  },
+  "page_stack_thick": {
+    "source_cell": [
+      20,
+      370,
+      335,
+      280
+    ],
+    "trimmed_size": [
+      276,
+      205
+    ],
+    "file": "05-page_stack_thick-v1.png"
+  },
+  "torn_page_wall": {
+    "source_cell": [
+      365,
+      335,
+      280,
+      330
+    ],
+    "trimmed_size": [
+      208,
+      282
+    ],
+    "file": "06-torn_page_wall-v1.png"
+  },
+  "folded_corner_door": {
+    "source_cell": [
+      645,
+      360,
+      280,
+      305
+    ],
+    "trimmed_size": [
+      208,
+      225
+    ],
+    "file": "07-folded_corner_door-v1.png"
+  },
+  "red_margin_strip": {
+    "source_cell": [
+      920,
+      490,
+      318,
+      115
+    ],
+    "trimmed_size": [
+      267,
+      46
+    ],
+    "file": "08-red_margin_strip-v1.png"
+  },
+  "paper_lamp": {
+    "source_cell": [
+      20,
+      660,
+      330,
+      280
+    ],
+    "trimmed_size": [
+      257,
+      228
+    ],
+    "file": "09-paper_lamp-v1.png"
+  },
+  "torn_page_alcove": {
+    "source_cell": [
+      360,
+      660,
+      275,
+      280
+    ],
+    "trimmed_size": [
+      190,
+      184
+    ],
+    "file": "10-torn_page_alcove-v1.png"
+  },
+  "pencil_equations": {
+    "source_cell": [
+      625,
+      650,
+      300,
+      290
+    ],
+    "trimmed_size": [
+      226,
+      156
+    ],
+    "file": "11-pencil_equations-v1.png"
+  },
+  "compass_circle_traces": {
+    "source_cell": [
+      920,
+      640,
+      318,
+      315
+    ],
+    "trimmed_size": [
+      212,
+      236
+    ],
+    "file": "12-compass_circle_traces-v1.png"
+  },
+  "eraser_crumbs": {
+    "source_cell": [
+      20,
+      935,
+      340,
+      303
+    ],
+    "trimmed_size": [
+      216,
+      182
+    ],
+    "file": "13-eraser_crumbs-v1.png"
+  },
+  "teal_page_tab": {
+    "source_cell": [
+      360,
+      935,
+      220,
+      303
+    ],
+    "trimmed_size": [
+      146,
+      179
+    ],
+    "file": "14-teal_page_tab-v1.png"
+  },
+  "desk_edge_shadow": {
+    "source_cell": [
+      575,
+      935,
+      305,
+      303
+    ],
+    "trimmed_size": [
+      261,
+      175
+    ],
+    "file": "15-desk_edge_shadow-v1.png"
+  },
+  "curled_scrap_pile": {
+    "source_cell": [
+      880,
+      935,
+      358,
+      303
+    ],
+    "trimmed_size": [
+      323,
+      241
+    ],
+    "file": "16-curled_scrap_pile-v1.png"
+  }
+}

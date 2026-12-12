@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2c3033" />
+    <title>校园文具的觉醒：夕照练习册</title>
+    <link rel="stylesheet" href="./styles.css?v=correction-boss-1" />
+  </head>
+  <body>
+    <main class="game-app">
+      <header class="game-header">
+        <div>
+          <h1>校园文具的觉醒</h1>
+          <p id="locationLine">放学后的第三排 · 文具盒聚落</p>
+        </div>
+        <p id="ruleLine" class="rule-line">靠近居民按 E 交谈 · 右侧进入练习册</p>
+      </header>
+
+      <section id="gameStage" class="game-stage" aria-label="校园文具的觉醒游戏区域">
+        <div class="canvas-frame">
+          <canvas id="gameCanvas" width="1024" height="576" tabindex="0" aria-label="游戏画面"></canvas>
+          <div id="gameOverlay" class="game-overlay">
+            <div class="overlay-copy">
+              <div id="overlayPortrait" class="overlay-portrait" aria-hidden="true" hidden>
+                <canvas id="overlayPortraitCanvas" width="128" height="128"></canvas>
+              </div>
+              <div class="overlay-body">
+                <p id="overlayChapter">夕照练习册</p>
+                <h2 id="overlayTitle">圆规「弧」</h2>
+                <p id="overlayText">在练习册的圆弧之间，找到擦除错误的机会。</p>
+                <button id="overlayButton" type="button">开始战斗</button>
+              </div>
+            </div>
+          </div>
+          <div id="hubDialogue" class="hub-dialogue" role="dialog" aria-live="polite" hidden>
+            <div class="dialogue-nameplate">
+              <strong id="dialogueName">阿钝</strong>
+              <span id="dialogueRole">铅笔头 · 守桌人</span>
+            </div>
+            <p id="dialogueText"></p>
+            <button id="dialogueNext" type="button">继续</button>
+          </div>
+        </div>
+
+        <div class="status-bar">
+          <p id="gameStatus" aria-live="polite">正在载入地图与动画……</p>
+          <div class="status-actions">
+            <button id="returnHubButton" type="button">返回第三排</button>
+            <button id="restartButton" type="button">重新开始</button>
+          </div>
+        </div>
+
+        <div class="control-guide" aria-label="操作说明">
+          <span><kbd>A</kbd><kbd>D</kbd> 移动</span>
+          <span><kbd>空格</kbd> 跳跃</span>
+          <span><kbd>E</kbd> 交谈 / 进入</span>
+          <span><kbd>J</kbd> 擦击</span>
+          <span id="focusGuide"><kbd>K</kbd> 长按聚集</span>
+          <span><kbd>R</kbd> 重开</span>
+        </div>
+
+        <div class="touch-controls" aria-label="触摸操作">
+          <div class="touch-group">
+            <button class="touch-button" data-action="left" aria-label="向左移动" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5 7.5 12l7 7" /></svg>
+            </button>
+            <button class="touch-button" data-action="right" aria-label="向右移动" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7" /></svg>
+            </button>
+          </div>
+          <div class="touch-group touch-actions">
+            <button class="touch-button text-button" data-action="jump" type="button">跳</button>
+            <button class="touch-button text-button interact-button" data-action="interact" type="button">交谈</button>
+            <button class="touch-button text-button attack-button" data-action="attack" type="button">擦击</button>
+            <button class="touch-button text-button focus-button" data-action="focus" type="button">聚集</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./game.js?v=gentler-pacing-1"></script>
+  </body>
+</html>

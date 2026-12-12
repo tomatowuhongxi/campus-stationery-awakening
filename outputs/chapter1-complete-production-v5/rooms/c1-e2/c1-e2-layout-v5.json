@@ -1,0 +1,369 @@
+{
+  "room_id": "c1-e2",
+  "room_name": "断针小径",
+  "native_size": [
+    1280,
+    360
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "camera_zones": [
+    [
+      0,
+      0,
+      640,
+      360
+    ],
+    [
+      640,
+      0,
+      640,
+      360
+    ]
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    4,
+    6
+  ],
+  "spawn": [
+    56,
+    256
+  ],
+  "exits": {
+    "left": "c1-e1",
+    "right": "c1-e3"
+  },
+  "solids": [
+    [
+      0,
+      288,
+      176,
+      72
+    ],
+    [
+      240,
+      256,
+      144,
+      104
+    ],
+    [
+      448,
+      304,
+      128,
+      56
+    ],
+    [
+      640,
+      240,
+      160,
+      120
+    ],
+    [
+      864,
+      288,
+      144,
+      72
+    ],
+    [
+      1072,
+      256,
+      208,
+      104
+    ],
+    [
+      0,
+      336,
+      1280,
+      24
+    ]
+  ],
+  "one_way_platforms": [
+    {
+      "rect": [
+        176,
+        240,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        384,
+        208,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        576,
+        256,
+        64,
+        16
+      ],
+      "kind": "ring"
+    },
+    {
+      "rect": [
+        800,
+        208,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        1008,
+        240,
+        64,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        304,
+        144,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        720,
+        128,
+        80,
+        16
+      ],
+      "kind": "ruler"
+    }
+  ],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        1280,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        184
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        320,
+        32,
+        40
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        1248,
+        24,
+        32,
+        184
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        1248,
+        320,
+        32,
+        40
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        208,
+        320
+      ],
+      "destination": "c1-e1"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        208,
+        320
+      ],
+      "destination": "c1-e3"
+    }
+  ],
+  "hazards": [
+    {
+      "type": "broken_compass_needles",
+      "rect": [
+        276,
+        230,
+        66,
+        26
+      ]
+    },
+    {
+      "type": "broken_compass_needles",
+      "rect": [
+        478,
+        278,
+        70,
+        26
+      ]
+    },
+    {
+      "type": "broken_compass_needles",
+      "rect": [
+        682,
+        214,
+        72,
+        26
+      ]
+    },
+    {
+      "type": "broken_compass_needles",
+      "rect": [
+        900,
+        262,
+        68,
+        26
+      ]
+    }
+  ],
+  "mechanisms": [],
+  "routes": {
+    "main": [
+      [
+        48,
+        272
+      ],
+      [
+        144,
+        272
+      ],
+      [
+        208,
+        224
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        416,
+        192
+      ],
+      [
+        520,
+        288
+      ],
+      [
+        608,
+        240
+      ],
+      [
+        720,
+        224
+      ],
+      [
+        832,
+        192
+      ],
+      [
+        936,
+        272
+      ],
+      [
+        1040,
+        224
+      ],
+      [
+        1200,
+        240
+      ]
+    ],
+    "recovery": [
+      [
+        520,
+        320
+      ],
+      [
+        640,
+        320
+      ],
+      [
+        720,
+        224
+      ]
+    ],
+    "optional": [
+      [
+        320,
+        240
+      ],
+      [
+        344,
+        128
+      ],
+      [
+        520,
+        144
+      ],
+      [
+        760,
+        112
+      ],
+      [
+        832,
+        192
+      ]
+    ]
+  },
+  "rest_point": null,
+  "arena": null,
+  "layers": [
+    "layers/c1-e2-far-v5.png",
+    "layers/c1-e2-mid-v5.png",
+    "layers/c1-e2-walls-v5.png",
+    "layers/c1-e2-shadows-v5.png",
+    "layers/c1-e2-terrain-v5.png",
+    "layers/c1-e2-mechanisms-v5.png",
+    "layers/c1-e2-decor-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow",
+    "warning-before-hazard"
+  ]
+}

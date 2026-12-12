@@ -1,0 +1,203 @@
+{
+  "room_id": "c1-boss",
+  "room_name": "弧的圆心",
+  "native_size": [
+    1120,
+    360
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "camera_zones": [
+    [
+      0,
+      0,
+      640,
+      360
+    ],
+    [
+      640,
+      0,
+      480,
+      360
+    ]
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    4,
+    8
+  ],
+  "spawn": [
+    64,
+    264
+  ],
+  "exits": {
+    "left": "c1-f2",
+    "post_battle_right": "third-row-shortcut"
+  },
+  "solids": [
+    [
+      0,
+      304,
+      1120,
+      56
+    ],
+    [
+      0,
+      288,
+      80,
+      16
+    ],
+    [
+      1040,
+      288,
+      80,
+      16
+    ]
+  ],
+  "one_way_platforms": [],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        1120,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        200
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        320,
+        32,
+        40
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        1088,
+        24,
+        32,
+        200
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        1088,
+        320,
+        32,
+        40
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": "c1-f2"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        224,
+        320
+      ],
+      "destination": null
+    }
+  ],
+  "hazards": [],
+  "mechanisms": [],
+  "routes": {
+    "main": [
+      [
+        64,
+        288
+      ],
+      [
+        240,
+        288
+      ],
+      [
+        560,
+        288
+      ],
+      [
+        880,
+        288
+      ],
+      [
+        1056,
+        288
+      ]
+    ],
+    "shortcut": [
+      [
+        960,
+        288
+      ],
+      [
+        1088,
+        272
+      ]
+    ]
+  },
+  "rest_point": null,
+  "arena": {
+    "bounds": [
+      64,
+      64,
+      992,
+      240
+    ],
+    "gate_lock": true,
+    "boss_spawn": [
+      560,
+      200
+    ],
+    "phase_count": 2
+  },
+  "layers": [
+    "layers/c1-boss-far-v5.png",
+    "layers/c1-boss-mid-v5.png",
+    "layers/c1-boss-walls-v5.png",
+    "layers/c1-boss-shadows-v5.png",
+    "layers/c1-boss-terrain-v5.png",
+    "layers/c1-boss-mechanisms-v5.png",
+    "layers/c1-boss-decor-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow",
+    "warning-before-hazard"
+  ]
+}

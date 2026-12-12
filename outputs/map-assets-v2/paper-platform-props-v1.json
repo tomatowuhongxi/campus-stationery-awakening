@@ -1,0 +1,167 @@
+{
+  "base_tile": 16,
+  "assist_snap": 8,
+  "image": "paper-platform-props-v1.png",
+  "props": {
+    "paper_strip_96": {
+      "rect": [
+        16,
+        36,
+        96,
+        16
+      ],
+      "collision": "one_way",
+      "snap": 16
+    },
+    "thick_graph_slab_96": {
+      "rect": [
+        144,
+        20,
+        96,
+        48
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "folded_triangle_ledge": {
+      "rect": [
+        272,
+        20,
+        96,
+        48
+      ],
+      "collision": "solid_slope",
+      "snap": 16
+    },
+    "curled_page_ramp": {
+      "rect": [
+        404,
+        4,
+        92,
+        64
+      ],
+      "collision": "solid_curve",
+      "snap": 8
+    },
+    "sticky_note_platform": {
+      "rect": [
+        16,
+        150,
+        80,
+        32
+      ],
+      "collision": "one_way",
+      "snap": 16
+    },
+    "sagging_paper_bridge": {
+      "rect": [
+        144,
+        148,
+        96,
+        36
+      ],
+      "collision": "one_way_curve",
+      "snap": 16
+    },
+    "stacked_exercise_book": {
+      "rect": [
+        272,
+        140,
+        96,
+        48
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "ring_bound_platform": {
+      "rect": [
+        400,
+        140,
+        96,
+        48
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "pencil_bridge": {
+      "rect": [
+        16,
+        270,
+        112,
+        24
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "ruler_ledge": {
+      "rect": [
+        144,
+        266,
+        112,
+        32
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "eraser_block": {
+      "rect": [
+        280,
+        264,
+        96,
+        40
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "paperclip_foothold": {
+      "rect": [
+        416,
+        250,
+        64,
+        56
+      ],
+      "collision": "one_way",
+      "snap": 16
+    },
+    "binder_clip_platform": {
+      "rect": [
+        30,
+        382,
+        84,
+        60
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "teal_notebook_stack": {
+      "rect": [
+        144,
+        392,
+        96,
+        48
+      ],
+      "collision": "solid",
+      "snap": 16
+    },
+    "binding_ring_step": {
+      "rect": [
+        280,
+        364,
+        80,
+        80
+      ],
+      "collision": "solid_ring",
+      "snap": 16
+    },
+    "folded_paper_tent": {
+      "rect": [
+        400,
+        360,
+        96,
+        80
+      ],
+      "collision": "solid_roof",
+      "snap": 16
+    }
+  }
+}

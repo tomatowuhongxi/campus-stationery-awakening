@@ -1,0 +1,96 @@
+{
+  "room_id": "c1-b1",
+  "room_name": "低格线",
+  "native_size": [
+    1280,
+    360
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "spawn": [
+    48,
+    220
+  ],
+  "solids": [
+    [
+      0,
+      256,
+      240,
+      104
+    ],
+    [
+      272,
+      240,
+      176,
+      120
+    ],
+    [
+      480,
+      272,
+      192,
+      88
+    ],
+    [
+      720,
+      224,
+      208,
+      136
+    ],
+    [
+      976,
+      256,
+      304,
+      104
+    ],
+    [
+      0,
+      336,
+      1280,
+      24
+    ]
+  ],
+  "one_way_platforms": [
+    [
+      320,
+      160,
+      80,
+      32
+    ],
+    [
+      432,
+      144,
+      80,
+      32
+    ],
+    [
+      544,
+      128,
+      112,
+      32
+    ]
+  ],
+  "hazards": [
+    [
+      568,
+      312,
+      72,
+      24
+    ]
+  ],
+  "exits": {
+    "left": "c1-a2",
+    "right": "c1-b2"
+  },
+  "route_legend": {
+    "main": "honey-gold",
+    "optional_challenge": "muted-teal",
+    "failure_recovery": "silver-gray"
+  },
+  "layers": [
+    "c1-b1-bg-far-v1.png",
+    "c1-b1-bg-mid-v1.png",
+    "c1-b1-terrain-v1.png",
+    "c1-b1-decor-fg-v1.png"
+  ],
+  "preview_only_actor": true
+}

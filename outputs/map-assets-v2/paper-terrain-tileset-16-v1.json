@@ -1,0 +1,1238 @@
+{
+  "tile_size": 16,
+  "image": "paper-terrain-tileset-16-v1.png",
+  "tiles": {
+    "paper_fill_0": {
+      "tile": [
+        0,
+        0
+      ],
+      "pixel": [
+        0,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_fill_1": {
+      "tile": [
+        1,
+        0
+      ],
+      "pixel": [
+        16,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_fill_2": {
+      "tile": [
+        2,
+        0
+      ],
+      "pixel": [
+        32,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_fill_3": {
+      "tile": [
+        3,
+        0
+      ],
+      "pixel": [
+        48,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_top_0": {
+      "tile": [
+        4,
+        0
+      ],
+      "pixel": [
+        64,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_top_1": {
+      "tile": [
+        5,
+        0
+      ],
+      "pixel": [
+        80,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_top_2": {
+      "tile": [
+        6,
+        0
+      ],
+      "pixel": [
+        96,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_top_3": {
+      "tile": [
+        7,
+        0
+      ],
+      "pixel": [
+        112,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_bottom": {
+      "tile": [
+        8,
+        0
+      ],
+      "pixel": [
+        128,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_left": {
+      "tile": [
+        9,
+        0
+      ],
+      "pixel": [
+        144,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_right": {
+      "tile": [
+        10,
+        0
+      ],
+      "pixel": [
+        160,
+        0
+      ],
+      "collision": "solid"
+    },
+    "outer_top_left": {
+      "tile": [
+        11,
+        0
+      ],
+      "pixel": [
+        176,
+        0
+      ],
+      "collision": "solid"
+    },
+    "outer_top_right": {
+      "tile": [
+        12,
+        0
+      ],
+      "pixel": [
+        192,
+        0
+      ],
+      "collision": "solid"
+    },
+    "outer_bottom_left": {
+      "tile": [
+        13,
+        0
+      ],
+      "pixel": [
+        208,
+        0
+      ],
+      "collision": "solid"
+    },
+    "outer_bottom_right": {
+      "tile": [
+        14,
+        0
+      ],
+      "pixel": [
+        224,
+        0
+      ],
+      "collision": "solid"
+    },
+    "paper_strip_full": {
+      "tile": [
+        15,
+        0
+      ],
+      "pixel": [
+        240,
+        0
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_00": {
+      "tile": [
+        0,
+        1
+      ],
+      "pixel": [
+        0,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_01": {
+      "tile": [
+        1,
+        1
+      ],
+      "pixel": [
+        16,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_02": {
+      "tile": [
+        2,
+        1
+      ],
+      "pixel": [
+        32,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_03": {
+      "tile": [
+        3,
+        1
+      ],
+      "pixel": [
+        48,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_04": {
+      "tile": [
+        4,
+        1
+      ],
+      "pixel": [
+        64,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_05": {
+      "tile": [
+        5,
+        1
+      ],
+      "pixel": [
+        80,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_06": {
+      "tile": [
+        6,
+        1
+      ],
+      "pixel": [
+        96,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_07": {
+      "tile": [
+        7,
+        1
+      ],
+      "pixel": [
+        112,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_08": {
+      "tile": [
+        8,
+        1
+      ],
+      "pixel": [
+        128,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_09": {
+      "tile": [
+        9,
+        1
+      ],
+      "pixel": [
+        144,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_10": {
+      "tile": [
+        10,
+        1
+      ],
+      "pixel": [
+        160,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_11": {
+      "tile": [
+        11,
+        1
+      ],
+      "pixel": [
+        176,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_12": {
+      "tile": [
+        12,
+        1
+      ],
+      "pixel": [
+        192,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_13": {
+      "tile": [
+        13,
+        1
+      ],
+      "pixel": [
+        208,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_14": {
+      "tile": [
+        14,
+        1
+      ],
+      "pixel": [
+        224,
+        16
+      ],
+      "collision": "solid"
+    },
+    "stacked_paper_15": {
+      "tile": [
+        15,
+        1
+      ],
+      "pixel": [
+        240,
+        16
+      ],
+      "collision": "solid"
+    },
+    "slope_1x1_up": {
+      "tile": [
+        0,
+        2
+      ],
+      "pixel": [
+        0,
+        32
+      ],
+      "collision": "solid"
+    },
+    "slope_1x1_down": {
+      "tile": [
+        1,
+        2
+      ],
+      "pixel": [
+        16,
+        32
+      ],
+      "collision": "solid"
+    },
+    "fold_slope_up": {
+      "tile": [
+        2,
+        2
+      ],
+      "pixel": [
+        32,
+        32
+      ],
+      "collision": "solid"
+    },
+    "fold_slope_down": {
+      "tile": [
+        3,
+        2
+      ],
+      "pixel": [
+        48,
+        32
+      ],
+      "collision": "solid"
+    },
+    "slope_2x1_up_a": {
+      "tile": [
+        4,
+        2
+      ],
+      "pixel": [
+        64,
+        32
+      ],
+      "collision": "solid"
+    },
+    "slope_2x1_up_b": {
+      "tile": [
+        5,
+        2
+      ],
+      "pixel": [
+        80,
+        32
+      ],
+      "collision": "solid"
+    },
+    "slope_2x1_down_a": {
+      "tile": [
+        6,
+        2
+      ],
+      "pixel": [
+        96,
+        32
+      ],
+      "collision": "solid"
+    },
+    "slope_2x1_down_b": {
+      "tile": [
+        7,
+        2
+      ],
+      "pixel": [
+        112,
+        32
+      ],
+      "collision": "solid"
+    },
+    "slope_alt_up": {
+      "tile": [
+        8,
+        2
+      ],
+      "pixel": [
+        128,
+        32
+      ],
+      "collision": "solid"
+    },
+    "slope_alt_down": {
+      "tile": [
+        9,
+        2
+      ],
+      "pixel": [
+        144,
+        32
+      ],
+      "collision": "solid"
+    },
+    "fold_alt_up": {
+      "tile": [
+        10,
+        2
+      ],
+      "pixel": [
+        160,
+        32
+      ],
+      "collision": "solid"
+    },
+    "fold_alt_down": {
+      "tile": [
+        11,
+        2
+      ],
+      "pixel": [
+        176,
+        32
+      ],
+      "collision": "solid"
+    },
+    "curl_a": {
+      "tile": [
+        12,
+        2
+      ],
+      "pixel": [
+        192,
+        32
+      ],
+      "collision": "solid"
+    },
+    "curl_b": {
+      "tile": [
+        13,
+        2
+      ],
+      "pixel": [
+        208,
+        32
+      ],
+      "collision": "solid"
+    },
+    "curl_c": {
+      "tile": [
+        14,
+        2
+      ],
+      "pixel": [
+        224,
+        32
+      ],
+      "collision": "solid"
+    },
+    "curl_d": {
+      "tile": [
+        15,
+        2
+      ],
+      "pixel": [
+        240,
+        32
+      ],
+      "collision": "solid"
+    },
+    "torn_top_0": {
+      "tile": [
+        0,
+        3
+      ],
+      "pixel": [
+        0,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_bottom_0": {
+      "tile": [
+        4,
+        3
+      ],
+      "pixel": [
+        64,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_top_1": {
+      "tile": [
+        1,
+        3
+      ],
+      "pixel": [
+        16,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_bottom_1": {
+      "tile": [
+        5,
+        3
+      ],
+      "pixel": [
+        80,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_top_2": {
+      "tile": [
+        2,
+        3
+      ],
+      "pixel": [
+        32,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_bottom_2": {
+      "tile": [
+        6,
+        3
+      ],
+      "pixel": [
+        96,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_top_3": {
+      "tile": [
+        3,
+        3
+      ],
+      "pixel": [
+        48,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_bottom_3": {
+      "tile": [
+        7,
+        3
+      ],
+      "pixel": [
+        112,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_0": {
+      "tile": [
+        8,
+        3
+      ],
+      "pixel": [
+        128,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_1": {
+      "tile": [
+        9,
+        3
+      ],
+      "pixel": [
+        144,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_2": {
+      "tile": [
+        10,
+        3
+      ],
+      "pixel": [
+        160,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_3": {
+      "tile": [
+        11,
+        3
+      ],
+      "pixel": [
+        176,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_4": {
+      "tile": [
+        12,
+        3
+      ],
+      "pixel": [
+        192,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_5": {
+      "tile": [
+        13,
+        3
+      ],
+      "pixel": [
+        208,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_6": {
+      "tile": [
+        14,
+        3
+      ],
+      "pixel": [
+        224,
+        48
+      ],
+      "collision": "solid"
+    },
+    "torn_vertical_7": {
+      "tile": [
+        15,
+        3
+      ],
+      "pixel": [
+        240,
+        48
+      ],
+      "collision": "solid"
+    },
+    "one_way_left_0": {
+      "tile": [
+        0,
+        4
+      ],
+      "pixel": [
+        0,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "one_way_mid_1": {
+      "tile": [
+        1,
+        4
+      ],
+      "pixel": [
+        16,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "one_way_mid_2": {
+      "tile": [
+        2,
+        4
+      ],
+      "pixel": [
+        32,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "one_way_right_3": {
+      "tile": [
+        3,
+        4
+      ],
+      "pixel": [
+        48,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "thin_paper_0": {
+      "tile": [
+        4,
+        4
+      ],
+      "pixel": [
+        64,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "thin_paper_1": {
+      "tile": [
+        5,
+        4
+      ],
+      "pixel": [
+        80,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "thin_paper_2": {
+      "tile": [
+        6,
+        4
+      ],
+      "pixel": [
+        96,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "thin_paper_3": {
+      "tile": [
+        7,
+        4
+      ],
+      "pixel": [
+        112,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "sticky_platform_0": {
+      "tile": [
+        8,
+        4
+      ],
+      "pixel": [
+        128,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "sticky_platform_1": {
+      "tile": [
+        9,
+        4
+      ],
+      "pixel": [
+        144,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "sticky_platform_2": {
+      "tile": [
+        10,
+        4
+      ],
+      "pixel": [
+        160,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "sticky_platform_3": {
+      "tile": [
+        11,
+        4
+      ],
+      "pixel": [
+        176,
+        64
+      ],
+      "collision": "one_way"
+    },
+    "folded_platform_0": {
+      "tile": [
+        12,
+        4
+      ],
+      "pixel": [
+        192,
+        64
+      ],
+      "collision": "solid"
+    },
+    "folded_platform_1": {
+      "tile": [
+        13,
+        4
+      ],
+      "pixel": [
+        208,
+        64
+      ],
+      "collision": "solid"
+    },
+    "folded_platform_2": {
+      "tile": [
+        14,
+        4
+      ],
+      "pixel": [
+        224,
+        64
+      ],
+      "collision": "solid"
+    },
+    "folded_platform_3": {
+      "tile": [
+        15,
+        4
+      ],
+      "pixel": [
+        240,
+        64
+      ],
+      "collision": "solid"
+    },
+    "breakable_paper_0": {
+      "tile": [
+        0,
+        5
+      ],
+      "pixel": [
+        0,
+        80
+      ],
+      "collision": "solid"
+    },
+    "breakable_paper_1": {
+      "tile": [
+        1,
+        5
+      ],
+      "pixel": [
+        16,
+        80
+      ],
+      "collision": "solid"
+    },
+    "breakable_paper_2": {
+      "tile": [
+        2,
+        5
+      ],
+      "pixel": [
+        32,
+        80
+      ],
+      "collision": "solid"
+    },
+    "breakable_paper_3": {
+      "tile": [
+        3,
+        5
+      ],
+      "pixel": [
+        48,
+        80
+      ],
+      "collision": "solid"
+    },
+    "fiber_seam_0": {
+      "tile": [
+        4,
+        5
+      ],
+      "pixel": [
+        64,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "fiber_seam_1": {
+      "tile": [
+        5,
+        5
+      ],
+      "pixel": [
+        80,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "fiber_seam_2": {
+      "tile": [
+        6,
+        5
+      ],
+      "pixel": [
+        96,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "fiber_seam_3": {
+      "tile": [
+        7,
+        5
+      ],
+      "pixel": [
+        112,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "erasable_scribble_0": {
+      "tile": [
+        8,
+        5
+      ],
+      "pixel": [
+        128,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "erasable_scribble_1": {
+      "tile": [
+        9,
+        5
+      ],
+      "pixel": [
+        144,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "erasable_scribble_2": {
+      "tile": [
+        10,
+        5
+      ],
+      "pixel": [
+        160,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "erasable_scribble_3": {
+      "tile": [
+        11,
+        5
+      ],
+      "pixel": [
+        176,
+        80
+      ],
+      "collision": "ability_gate"
+    },
+    "circle_mark_0": {
+      "tile": [
+        12,
+        5
+      ],
+      "pixel": [
+        192,
+        80
+      ],
+      "collision": "decorative"
+    },
+    "circle_mark_1": {
+      "tile": [
+        13,
+        5
+      ],
+      "pixel": [
+        208,
+        80
+      ],
+      "collision": "decorative"
+    },
+    "circle_mark_2": {
+      "tile": [
+        14,
+        5
+      ],
+      "pixel": [
+        224,
+        80
+      ],
+      "collision": "decorative"
+    },
+    "circle_mark_3": {
+      "tile": [
+        15,
+        5
+      ],
+      "pixel": [
+        240,
+        80
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_00": {
+      "tile": [
+        0,
+        6
+      ],
+      "pixel": [
+        0,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_01": {
+      "tile": [
+        1,
+        6
+      ],
+      "pixel": [
+        16,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_02": {
+      "tile": [
+        2,
+        6
+      ],
+      "pixel": [
+        32,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_03": {
+      "tile": [
+        3,
+        6
+      ],
+      "pixel": [
+        48,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_04": {
+      "tile": [
+        4,
+        6
+      ],
+      "pixel": [
+        64,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_05": {
+      "tile": [
+        5,
+        6
+      ],
+      "pixel": [
+        80,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_06": {
+      "tile": [
+        6,
+        6
+      ],
+      "pixel": [
+        96,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_07": {
+      "tile": [
+        7,
+        6
+      ],
+      "pixel": [
+        112,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_08": {
+      "tile": [
+        8,
+        6
+      ],
+      "pixel": [
+        128,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_09": {
+      "tile": [
+        9,
+        6
+      ],
+      "pixel": [
+        144,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_10": {
+      "tile": [
+        10,
+        6
+      ],
+      "pixel": [
+        160,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_11": {
+      "tile": [
+        11,
+        6
+      ],
+      "pixel": [
+        176,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_12": {
+      "tile": [
+        12,
+        6
+      ],
+      "pixel": [
+        192,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_13": {
+      "tile": [
+        13,
+        6
+      ],
+      "pixel": [
+        208,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_14": {
+      "tile": [
+        14,
+        6
+      ],
+      "pixel": [
+        224,
+        96
+      ],
+      "collision": "decorative"
+    },
+    "paper_decal_15": {
+      "tile": [
+        15,
+        6
+      ],
+      "pixel": [
+        240,
+        96
+      ],
+      "collision": "decorative"
+    }
+  }
+}

@@ -1,0 +1,789 @@
+{
+  "room_id": "c1-b2",
+  "room_name": "折页跷板",
+  "native_size": [
+    1280,
+    720
+  ],
+  "camera_view": [
+    640,
+    360
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "expected_first_clear_minutes": [
+    7,
+    10
+  ],
+  "spawn": [
+    64,
+    288
+  ],
+  "exits": {
+    "left": "c1-b1",
+    "right": "c1-c1",
+    "lower_secret": "eraser-crumb-secret-after-a1"
+  },
+  "solids": [
+    [
+      0,
+      320,
+      208,
+      64
+    ],
+    [
+      400,
+      224,
+      96,
+      48
+    ],
+    [
+      560,
+      304,
+      144,
+      80
+    ],
+    [
+      736,
+      256,
+      176,
+      128
+    ],
+    [
+      976,
+      304,
+      304,
+      80
+    ],
+    [
+      1088,
+      160,
+      160,
+      48
+    ],
+    [
+      0,
+      592,
+      256,
+      128
+    ],
+    [
+      384,
+      576,
+      176,
+      144
+    ],
+    [
+      560,
+      608,
+      144,
+      112
+    ],
+    [
+      704,
+      608,
+      192,
+      112
+    ],
+    [
+      1056,
+      560,
+      224,
+      160
+    ]
+  ],
+  "one_way_platforms": [
+    {
+      "rect": [
+        64,
+        256,
+        64,
+        16
+      ],
+      "kind": "paper",
+      "role": "upper_route_first_step"
+    },
+    {
+      "rect": [
+        192,
+        320,
+        64,
+        16
+      ],
+      "kind": "paper",
+      "role": "seesaw_entry_lip"
+    },
+    {
+      "rect": [
+        512,
+        304,
+        64,
+        16
+      ],
+      "kind": "paper",
+      "role": "seesaw_exit_lip"
+    },
+    {
+      "rect": [
+        112,
+        208,
+        80,
+        32
+      ],
+      "kind": "sticky"
+    },
+    {
+      "rect": [
+        240,
+        176,
+        112,
+        32
+      ],
+      "kind": "ruler"
+    },
+    {
+      "rect": [
+        400,
+        224,
+        96,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        560,
+        160,
+        80,
+        32
+      ],
+      "kind": "sticky"
+    },
+    {
+      "rect": [
+        688,
+        128,
+        144,
+        32
+      ],
+      "kind": "ruler"
+    },
+    {
+      "rect": [
+        864,
+        176,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        992,
+        208,
+        128,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        440,
+        480,
+        80,
+        32
+      ],
+      "kind": "sticky"
+    },
+    {
+      "rect": [
+        520,
+        416,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        504,
+        352,
+        56,
+        16
+      ],
+      "kind": "paper",
+      "role": "left_recovery_step"
+    },
+    {
+      "rect": [
+        936,
+        480,
+        80,
+        16
+      ],
+      "kind": "paper"
+    },
+    {
+      "rect": [
+        896,
+        416,
+        80,
+        32
+      ],
+      "kind": "binder",
+      "role": "right_recovery_step"
+    },
+    {
+      "rect": [
+        912,
+        352,
+        64,
+        16
+      ],
+      "kind": "paper",
+      "role": "right_recovery_step"
+    }
+  ],
+  "slope_collision_polygons": {
+    "lower_left_fold": [
+      [
+        256,
+        592
+      ],
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        592
+      ]
+    ],
+    "lower_right_curl": [
+      [
+        896,
+        608
+      ],
+      [
+        1056,
+        496
+      ],
+      [
+        1056,
+        608
+      ]
+    ]
+  },
+  "hazards": [
+    [
+      584,
+      578,
+      72,
+      30
+    ]
+  ],
+  "ability_gates": [
+    {
+      "ability": "A1 留白波",
+      "rect": [
+        112,
+        512,
+        48,
+        80
+      ],
+      "destination": "lower_secret"
+    },
+    {
+      "ability": "A3 回形牵引",
+      "anchor": [
+        864,
+        96
+      ],
+      "destination": "upper_shortcut"
+    }
+  ],
+  "collectibles": [
+    {
+      "type": "撕角收藏",
+      "position": [
+        1168,
+        132
+      ],
+      "route": "upper_optional"
+    }
+  ],
+  "rest_point": {
+    "name": "折角灯",
+    "position": [
+      1200,
+      288
+    ]
+  },
+  "seesaw": {
+    "world_origin": [
+      208,
+      304
+    ],
+    "weight_start": [
+      176,
+      276
+    ],
+    "entry_lip": [
+      192,
+      320,
+      64,
+      16
+    ],
+    "exit_lip": [
+      512,
+      304,
+      64,
+      16
+    ],
+    "activation_zones": {
+      "left": [
+        240,
+        304,
+        104,
+        72
+      ],
+      "right": [
+        424,
+        304,
+        104,
+        72
+      ]
+    },
+    "states": [
+      {
+        "state": "neutral",
+        "angle_degrees": 0,
+        "pivot_world": [
+          384,
+          352
+        ],
+        "surface_collision_polygon": [
+          [
+            240,
+            334
+          ],
+          [
+            528,
+            334
+          ],
+          [
+            528,
+            348
+          ],
+          [
+            240,
+            348
+          ]
+        ],
+        "visual_file": "folded-page-seesaw-neutral-v2.png"
+      },
+      {
+        "state": "left_weighted",
+        "angle_degrees": 8,
+        "pivot_world": [
+          384,
+          352
+        ],
+        "surface_collision_polygon": [
+          [
+            240,
+            354
+          ],
+          [
+            528,
+            314
+          ],
+          [
+            530,
+            328
+          ],
+          [
+            242,
+            368
+          ]
+        ],
+        "visual_file": "folded-page-seesaw-left_weighted-v2.png"
+      },
+      {
+        "state": "right_weighted",
+        "angle_degrees": -8,
+        "pivot_world": [
+          384,
+          352
+        ],
+        "surface_collision_polygon": [
+          [
+            240,
+            314
+          ],
+          [
+            528,
+            354
+          ],
+          [
+            526,
+            368
+          ],
+          [
+            238,
+            328
+          ]
+        ],
+        "visual_file": "folded-page-seesaw-right_weighted-v2.png"
+      },
+      {
+        "state": "fixed_shortcut",
+        "angle_degrees": 0,
+        "pivot_world": [
+          384,
+          352
+        ],
+        "surface_collision_polygon": [
+          [
+            240,
+            334
+          ],
+          [
+            528,
+            334
+          ],
+          [
+            528,
+            348
+          ],
+          [
+            240,
+            348
+          ]
+        ],
+        "visual_file": "folded-page-seesaw-fixed_shortcut-v2.png"
+      }
+    ],
+    "collision_policy": "切换状态时同步替换 surface_collision_polygon；不得直接使用旋转贴图 Alpha 作为碰撞",
+    "fail_safe": "任一状态都能从入口唇跳到跷板并到达出口唇；玩家离开机关区 0.35 秒后才允许复位",
+    "persistence": "首次通过后由回形针固定为平缓捷径"
+  },
+  "traversal_budget": {
+    "reference_player_size": [
+      28,
+      36
+    ],
+    "max_required_jump_up": 64,
+    "max_required_gap": 64,
+    "minimum_landing_width": 56,
+    "notes": "主路不要求利用倾斜端点获得额外高度；左右下层回收路均以不超过 64px 的连续台阶返回主路",
+    "required_jump_checks": [
+      {
+        "segment": "上层首级 1",
+        "rise_px": 64,
+        "gap_px": 0
+      },
+      {
+        "segment": "上层首级 2",
+        "rise_px": 48,
+        "gap_px": 0
+      },
+      {
+        "segment": "跷板 neutral → 出口唇",
+        "rise_px": 30,
+        "gap_px": 0
+      },
+      {
+        "segment": "跷板 left_weighted → 出口唇",
+        "rise_px": 10,
+        "gap_px": 0
+      },
+      {
+        "segment": "跷板 right_weighted → 出口唇",
+        "rise_px": 50,
+        "gap_px": 0
+      },
+      {
+        "segment": "左回收踏板 1→2",
+        "rise_px": 64,
+        "gap_px": 0
+      },
+      {
+        "segment": "左回收踏板 2→3",
+        "rise_px": 64,
+        "gap_px": 0
+      },
+      {
+        "segment": "左回收踏板 3→主路",
+        "rise_px": 48,
+        "gap_px": 0
+      },
+      {
+        "segment": "右回收踏板 1→2",
+        "rise_px": 64,
+        "gap_px": 0
+      },
+      {
+        "segment": "右回收踏板 2→3",
+        "rise_px": 64,
+        "gap_px": 0
+      },
+      {
+        "segment": "右回收踏板 3→主路",
+        "rise_px": 48,
+        "gap_px": 0
+      }
+    ]
+  },
+  "playability_fix": {
+    "revision": "2026-08-09",
+    "issues_fixed": [
+      "为四种跷板状态补齐可直接导入 Godot 的世界坐标碰撞多边形",
+      "在跷板左右加入 16px 网格对齐的容错唇，移除边缘精确跳要求",
+      "为左右失足回收路线补齐中间台阶，消除 112–128px 的不可达高差",
+      "为上层技巧路线加入首级台阶，避免从主地面直接上跳 112px"
+    ]
+  },
+  "routes": {
+    "main": [
+      [
+        48,
+        304
+      ],
+      [
+        176,
+        304
+      ],
+      [
+        240,
+        318
+      ],
+      [
+        384,
+        318
+      ],
+      [
+        520,
+        318
+      ],
+      [
+        616,
+        288
+      ],
+      [
+        816,
+        240
+      ],
+      [
+        1040,
+        288
+      ],
+      [
+        1232,
+        288
+      ]
+    ],
+    "upper_optional": [
+      [
+        96,
+        240
+      ],
+      [
+        152,
+        192
+      ],
+      [
+        296,
+        160
+      ],
+      [
+        448,
+        208
+      ],
+      [
+        600,
+        144
+      ],
+      [
+        760,
+        112
+      ],
+      [
+        904,
+        160
+      ],
+      [
+        1056,
+        192
+      ],
+      [
+        1168,
+        144
+      ]
+    ],
+    "recovery_left": [
+      [
+        248,
+        368
+      ],
+      [
+        320,
+        544
+      ],
+      [
+        440,
+        464
+      ],
+      [
+        544,
+        400
+      ],
+      [
+        536,
+        336
+      ],
+      [
+        584,
+        288
+      ]
+    ],
+    "recovery_right": [
+      [
+        688,
+        400
+      ],
+      [
+        752,
+        592
+      ],
+      [
+        976,
+        512
+      ],
+      [
+        976,
+        464
+      ],
+      [
+        936,
+        400
+      ],
+      [
+        944,
+        336
+      ],
+      [
+        1008,
+        288
+      ]
+    ],
+    "ability_return": [
+      [
+        136,
+        560
+      ],
+      [
+        88,
+        544
+      ]
+    ]
+  },
+  "layers": [
+    "layers/source-c1-b2-bg-far-v2.png",
+    "layers/source-c1-b2-bg-mid-v2.png",
+    "layers/source-c1-b2-decor-fg-v2.png",
+    "layers/source-c1-b2-mechanism-neutral-v2.png",
+    "layers/source-c1-b2-terrain-v2.png",
+    "layers/c1-b2-material-boundary-upgrade-v5.png"
+  ],
+  "boundary_walls": [
+    {
+      "id": "ceiling",
+      "rect": [
+        0,
+        0,
+        1280,
+        24
+      ],
+      "side": "ceiling",
+      "collision": "solid"
+    },
+    {
+      "id": "left_upper",
+      "rect": [
+        0,
+        24,
+        32,
+        232
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "left_lower",
+      "rect": [
+        0,
+        384,
+        32,
+        336
+      ],
+      "side": "left",
+      "collision": "solid"
+    },
+    {
+      "id": "right_upper",
+      "rect": [
+        1248,
+        24,
+        32,
+        232
+      ],
+      "side": "right",
+      "collision": "solid"
+    },
+    {
+      "id": "right_lower",
+      "rect": [
+        1248,
+        384,
+        32,
+        336
+      ],
+      "side": "right",
+      "collision": "solid"
+    }
+  ],
+  "boundary_openings": [
+    {
+      "side": "left",
+      "range_y": [
+        256,
+        384
+      ],
+      "destination": "c1-b1"
+    },
+    {
+      "side": "right",
+      "range_y": [
+        256,
+        384
+      ],
+      "destination": "c1-c1"
+    }
+  ],
+  "package_version": "v5-complete-chapter",
+  "self_contained_source_layers": [
+    "layers/source-c1-b2-bg-far-v2.png",
+    "layers/source-c1-b2-bg-mid-v2.png",
+    "layers/source-c1-b2-decor-fg-v2.png",
+    "layers/source-c1-b2-mechanism-neutral-v2.png",
+    "layers/source-c1-b2-terrain-v2.png",
+    "layers/c1-b2-material-boundary-upgrade-v5.png"
+  ],
+  "visual_invariants": [
+    "visible boundary walls",
+    "dark outline",
+    "paper thickness",
+    "contact shadow"
+  ]
+}

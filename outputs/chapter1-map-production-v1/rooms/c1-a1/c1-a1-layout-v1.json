@@ -1,0 +1,53 @@
+{
+  "room_id": "c1-a1",
+  "room_name": "翻开的第一页",
+  "native_size": [
+    640,
+    360
+  ],
+  "tile_size": 16,
+  "assist_snap": 8,
+  "spawn": [
+    80,
+    252
+  ],
+  "solids": [
+    [
+      0,
+      288,
+      640,
+      72
+    ],
+    [
+      144,
+      240,
+      176,
+      48
+    ]
+  ],
+  "one_way_platforms": [
+    [
+      352,
+      224,
+      96,
+      16
+    ]
+  ],
+  "hazards": [],
+  "exits": {
+    "left": "第三排",
+    "right": "c1-a2"
+  },
+  "route_legend": {
+    "main": "honey-gold",
+    "optional_challenge": "muted-teal",
+    "failure_recovery": "silver-gray"
+  },
+  "layers": [
+    "c1-a1-bg-far-v1.png",
+    "c1-a1-bg-mid-v1.png",
+    "c1-a1-terrain-v1.png",
+    "c1-a1-decor-fg-v1.png"
+  ],
+  "preview_only_actor": true
+}
